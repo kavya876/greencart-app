@@ -1,0 +1,26 @@
+[
+  {
+    "routeId": "R1",
+    "distanceKm": 10,
+    "trafficLevel": "Low",
+    "baseTimeMinutes": 30
+  },
+  {
+    "routeId": "R2",
+    "distanceKm": 25,
+    "trafficLevel": "High",
+    "baseTimeMinutes": 60
+  },
+  {
+    "routeId": "R3",
+    "distanceKm": 8,
+    "trafficLevel": "Medium",
+    "baseTimeMinutes": 20
+  },
+  {
+    "routeId": "R4",
+    "distanceKm": 15,
+    "trafficLevel": "High",
+    "baseTimeMinutes": 45
+  }
+]

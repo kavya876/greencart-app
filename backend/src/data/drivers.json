@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Ravi",
+    "currentShiftHours": 2,
+    "past7DaysHours": [
+      7,
+      8,
+      6,
+      9,
+      5,
+      7,
+      6
+    ]
+  },
+  {
+    "name": "Asha",
+    "currentShiftHours": 1,
+    "past7DaysHours": [
+      4,
+      5,
+      6,
+      4,
+      4,
+      5,
+      3
+    ]
+  },
+  {
+    "name": "Suresh",
+    "currentShiftHours": 0,
+    "past7DaysHours": [
+      8,
+      9,
+      7,
+      8,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Fatima",
+    "currentShiftHours": 3,
+    "past7DaysHours": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  }
+]
